@@ -1,0 +1,18 @@
+{
+  "codes": [
+    {
+      "code": "UNLOCKTRUFFLE",
+      "type": "unlockAddon",
+      "addonId": "truffle-sauce",
+      "messageKey": "code.successTruffle",
+      "descriptionKey": "code.descTruffle"
+    },
+    {
+      "code": "FIREPASS",
+      "type": "unlockAddon",
+      "addonId": "fire-sauce",
+      "messageKey": "code.successFireSauce",
+      "descriptionKey": "code.descFireSauce"
+    }
+  ]
+}

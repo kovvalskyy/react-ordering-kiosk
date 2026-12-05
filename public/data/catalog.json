@@ -1,0 +1,126 @@
+{
+  "tags": [
+    { "id": "vegan", "labelKey": "tag.vegan" },
+    { "id": "spicy", "labelKey": "tag.spicy" },
+    { "id": "new", "labelKey": "tag.new" }
+  ],
+  "categories": [
+    {
+      "id": "burgers",
+      "nameKey": "category.burgers.name",
+      "descriptionKey": "category.burgers.description",
+      "image": "/images/categories/burgers.png"
+    },
+    {
+      "id": "wraps",
+      "nameKey": "category.wraps.name",
+      "descriptionKey": "category.wraps.description",
+      "image": "/images/categories/wraps.png"
+    },
+    {
+      "id": "bowls",
+      "nameKey": "category.bowls.name",
+      "descriptionKey": "category.bowls.description",
+      "image": "/images/categories/bowls.png"
+    }
+  ],
+  "products": [
+    {
+      "id": "classic-burger",
+      "categoryId": "burgers",
+      "nameKey": "product.classicBurger.name",
+      "descriptionKey": "product.classicBurger.description",
+      "basePrice": 28,
+      "tags": ["new"],
+      "variants": [
+        { "id": "standard", "nameKey": "variant.standard", "priceModifier": 0 },
+        { "id": "double", "nameKey": "variant.double", "priceModifier": 6 }
+      ],
+      "defaultIngredients": [
+        { "id": "bun", "nameKey": "ingredient.bun", "price": 0 },
+        { "id": "beef-patty", "nameKey": "ingredient.beefPatty", "price": 0 },
+        { "id": "onion", "nameKey": "ingredient.onion", "price": 0.8 },
+        { "id": "pickles", "nameKey": "ingredient.pickles", "price": 0.7 },
+        { "id": "lettuce", "nameKey": "ingredient.lettuce", "price": 0.9 }
+      ],
+      "addons": [
+        { "id": "cheddar", "nameKey": "addon.cheddar", "price": 2 },
+        { "id": "bacon", "nameKey": "addon.bacon", "price": 3 },
+        { "id": "fries", "nameKey": "addon.fries", "price": 5 },
+        { "id": "drink", "nameKey": "addon.drink", "price": 4 },
+        {
+          "id": "truffle-sauce",
+          "nameKey": "addon.truffleSauce",
+          "price": 4.5,
+          "hidden": true
+        }
+      ],
+      "pricingRules": [
+        {
+          "id": "burger-set",
+          "type": "bundleSetPrice",
+          "labelKey": "rule.burgerSet",
+          "triggerAddonIds": ["fries", "drink"],
+          "setPrice": 35
+        }
+      ]
+    },
+    {
+      "id": "spicy-wrap",
+      "categoryId": "wraps",
+      "nameKey": "product.spicyWrap.name",
+      "descriptionKey": "product.spicyWrap.description",
+      "basePrice": 22,
+      "tags": ["spicy", "new"],
+      "variants": [
+        { "id": "standard", "nameKey": "variant.standard", "priceModifier": 0 },
+        { "id": "large", "nameKey": "variant.large", "priceModifier": 4 }
+      ],
+      "defaultIngredients": [
+        { "id": "tortilla", "nameKey": "ingredient.tortilla", "price": 0 },
+        { "id": "chicken", "nameKey": "ingredient.chicken", "price": 0 },
+        { "id": "jalapeno", "nameKey": "ingredient.jalapeno", "price": 1 },
+        { "id": "cabbage", "nameKey": "ingredient.cabbage", "price": 0.6 },
+        { "id": "sauce", "nameKey": "ingredient.sauce", "price": 0.7 }
+      ],
+      "addons": [
+        { "id": "extra-jalapeno", "nameKey": "addon.extraJalapeno", "price": 1.2 },
+        { "id": "guacamole", "nameKey": "addon.guacamole", "price": 2.8 },
+        { "id": "drink", "nameKey": "addon.drink", "price": 4 },
+        {
+          "id": "fire-sauce",
+          "nameKey": "addon.fireSauce",
+          "price": 2.5,
+          "hidden": true
+        }
+      ],
+      "pricingRules": []
+    },
+    {
+      "id": "vegan-bowl",
+      "categoryId": "bowls",
+      "nameKey": "product.veganBowl.name",
+      "descriptionKey": "product.veganBowl.description",
+      "basePrice": 36,
+      "tags": ["vegan"],
+      "variants": [
+        { "id": "regular", "nameKey": "variant.regular", "priceModifier": 0 },
+        { "id": "protein-plus", "nameKey": "variant.proteinPlus", "priceModifier": 10 }
+      ],
+      "defaultIngredients": [
+        { "id": "rice", "nameKey": "ingredient.rice", "price": 0 },
+        { "id": "tofu", "nameKey": "ingredient.tofu", "price": 0 },
+        { "id": "cucumber", "nameKey": "ingredient.cucumber", "price": 0.6 },
+        { "id": "carrot", "nameKey": "ingredient.carrot", "price": 0.5 },
+        { "id": "sesame", "nameKey": "ingredient.sesame", "price": 0.8 }
+      ],
+      "addons": [
+        { "id": "edamame", "nameKey": "addon.edamame", "price": 2 },
+        { "id": "avocado", "nameKey": "addon.avocado", "price": 3 },
+        { "id": "kimchi", "nameKey": "addon.kimchi", "price": 2.5 },
+        { "id": "soup", "nameKey": "addon.soup", "price": 3.5 }
+      ],
+      "pricingRules": []
+    }
+  ]
+}
