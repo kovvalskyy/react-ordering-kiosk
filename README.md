@@ -1,57 +1,59 @@
-# Kiosk samoobsługowy w React
+# React Ordering Kiosk
 
-Interfejs kiosku gastronomicznego, który prowadzi od wyboru produktu do potwierdzenia zamówienia. Płatność i odbiór są symulowane w przeglądarce.
+[Polski](README.pl.md)
 
-![Potwierdzenie zamówienia w kiosku](docs/kiosk-demo.png)
+A self-service food ordering interface that takes users from product selection to order confirmation. Payment and pickup are simulated in the browser.
 
-## Co robi aplikacja
+![Order confirmation with the order number, payment method, and summary](docs/kiosk-demo.png)
 
-- Wyświetla kategorie i produkty oraz umożliwia filtrowanie katalogu.
-- Pozwala skonfigurować wariant produktu, składniki i dodatki.
-- Obsługuje koszyk, zmianę liczby produktów i kody promocyjne.
-- Prowadzi przez wybór płatności i odbioru do podsumowania z numerem zamówienia.
-- Udostępnia interfejs w języku polskim i angielskim.
+## Features
 
-## Technologie
+- Browse categories and filter the product catalog.
+- Select a product variant, remove ingredients, and add extras.
+- Manage cart quantities and apply promo codes that unlock extras.
+- Select a payment method and pickup type, then view an order summary with an order number.
+- Use the interface in Polish or English.
 
-- **React i React Router** obsługują widoki, nawigację i stan zamówienia.
-- **Vite** uruchamia serwer deweloperski i przygotowuje wersję produkcyjną.
-- **Sass** odpowiada za style, a lokalne pliki **JSON** zawierają katalog i kody promocyjne.
+## Technology
 
-## Uruchomienie lokalne
+- **React and React Router** handle the interface, navigation, and order state.
+- **Vite** runs the development server and builds the production site.
+- **Sass** styles the interface. Local **JSON** files provide catalog and promo code data.
 
-Potrzebujesz Node.js w wersji obsługiwanej przez Vite (`^20.19.0 || >=22.12.0`) i npm. Polecenia uruchom w PowerShellu, w katalogu projektu.
+## Run locally
+
+You need npm and a Node.js version supported by Vite (`^20.19.0 || >=22.12.0`). Run these commands in PowerShell from the project directory.
 
 ```powershell
 npm.cmd ci
 npm.cmd run dev
 ```
 
-Otwórz [http://localhost:5173](http://localhost:5173/).
+Open the development site. [Open the kiosk](http://localhost:5173/)
 
-## Scenariusz demo
+## Demo
 
-1. Wybierz kategorię **Burgery**, a następnie **Classic Burger**.
-2. Skonfiguruj produkt i kliknij **Dodaj do koszyka**.
-3. Otwórz koszyk i wybierz **Przejdź do finalizacji**.
-4. Wybierz przykładową metodę płatności i typ odbioru. Kliknij **Dalej**.
-5. Sprawdź numer zamówienia i podsumowanie na ekranie potwierdzenia.
+1. Switch the interface to **EN**, then choose **Burgers** and open **Classic Burger**.
+2. Customize the product and select **Add to cart**.
+3. Open the cart and proceed to checkout.
+4. Choose a payment method and pickup type, then select **Next**.
+5. Check the order number and summary on the confirmation screen.
 
-![Konfigurator burgera z podwójnym wariantem, bez cebuli i z bekonem oraz przeliczoną ceną](docs/screenshots/burger-configurator.png)
+![Burger configurator showing a double burger without onion, with bacon, and the recalculated price](docs/screenshots/burger-configurator.png)
 
-## Wdrożenie
+## Deployment
 
-Zbuduj projekt i uruchom lokalny podgląd:
+Build and preview the production site locally.
 
 ```powershell
 npm.cmd run build
 npm.cmd run preview
 ```
 
-Pliki do publikacji są w `dist/`. Jeśli hostujesz aplikację w głównej ścieżce domeny, skonfiguruj przekierowanie tras aplikacji do `index.html`. Dla GitHub Pages w ścieżce repozytorium zbuduj projekt z odpowiednią ścieżką bazową:
+The build output is in `dist/`. When serving the site at the domain root, route application paths to `index.html`. For GitHub Pages under the repository path, build with the repository-specific base path.
 
 ```powershell
 npm.cmd run build -- --base=/react-ordering-kiosk/
 ```
 
-Opublikuj zawartość `dist/`. Ten wariant używa adresów z `#`, więc odświeżanie ekranów nie wymaga dodatkowych przekierowań. Jeśli repozytorium ma inną nazwę, dostosuj wartość `--base`.
+Publish the contents of `dist/`. This build uses hash-based routes, so refreshing a route requires no server redirects. Adjust `--base` if the repository name changes.
