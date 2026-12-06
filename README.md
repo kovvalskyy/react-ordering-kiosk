@@ -6,6 +6,10 @@ A self-service food ordering interface that takes users from product selection t
 
 ![Order confirmation with the order number, payment method, and summary](docs/kiosk-demo.png)
 
+## Context and contribution
+
+University coursework project in frontend development. The author built the product configurator, cart and checkout flow, and Polish and English React interface.
+
 ## Features
 
 - Browse categories and filter the product catalog.

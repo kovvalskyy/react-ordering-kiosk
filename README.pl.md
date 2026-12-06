@@ -6,6 +6,10 @@ Interfejs kiosku gastronomicznego, który prowadzi od wyboru produktu do potwier
 
 ![Potwierdzenie zamówienia w kiosku](docs/kiosk-demo.png)
 
+## Kontekst i wkład
+
+Projekt uczelniany z tworzenia interfejsów webowych. Wkład autora obejmował konfigurator produktów, koszyk i proces składania zamówienia oraz polską i angielską wersję interfejsu w React.
+
 ## Co robi aplikacja
 
 - Wyświetla kategorie i produkty oraz umożliwia filtrowanie katalogu.
