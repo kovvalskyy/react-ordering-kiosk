@@ -45,6 +45,18 @@ Otwórz [http://localhost:5173](http://localhost:5173/).
 
 ![Konfigurator burgera z podwójnym wariantem, bez cebuli i z bekonem oraz przeliczoną ceną](docs/screenshots/burger-configurator.png)
 
+## Testy
+
+Zainstaluj zależności i Chromium, a następnie uruchom testy Playwright w katalogu projektu.
+
+```powershell
+npm.cmd ci
+npm.cmd exec -- playwright install chromium
+npm.cmd test
+```
+
+Playwright buduje aplikację pod ścieżkę GitHub Pages i uruchamia podgląd na porcie `4174`. Testy obejmują dwa kolejne zamówienia, przeliczanie ceny po konfiguracji produktu oraz zachowanie formularza po dwóch poprawnych kodach i błędnym kodzie.
+
 ## Wdrożenie
 
 Zbuduj projekt i uruchom lokalny podgląd:

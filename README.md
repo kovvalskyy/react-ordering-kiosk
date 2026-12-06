@@ -45,6 +45,18 @@ Open the development site. [Open the kiosk](http://localhost:5173/)
 
 ![Burger configurator showing a double burger without onion, with bacon, and the recalculated price](docs/screenshots/burger-configurator.png)
 
+## Tests
+
+Install the dependencies and Chromium, then run the Playwright tests from the project directory.
+
+```powershell
+npm.cmd ci
+npm.cmd exec -- playwright install chromium
+npm.cmd test
+```
+
+Playwright builds the site for the GitHub Pages base path and starts a preview on port `4174`. The tests cover two consecutive orders, custom pricing, and how the promo code form handles consecutive valid codes and invalid input.
+
 ## Deployment
 
 Build and preview the production site locally.
